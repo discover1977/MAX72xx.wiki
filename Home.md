@@ -168,7 +168,7 @@ MAX7219/MAX7221 Wiki
 
 `char Text[16];`
 
-`sprint(Text, “ HELLO    %4u  ”, 7219);`
+`sprintf(Text, “ HELLO    %4u  ”, 7219);`
 
 `MAX72xx_OutSym(Text, 16);`
 
